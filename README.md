@@ -86,13 +86,13 @@ uv sync
 **HTTP mode:**
 
 ```bash
-python main.py --mode http --port 9000
+python server.py --mode http --port 9000
 ```
 
 **Stdio mode (for integration as a tool):**
 
 ```bash
-python main.py --mode stdio
+python server.py --mode stdio
 ```
 
 
